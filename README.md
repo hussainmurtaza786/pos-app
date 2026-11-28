@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# POS App
 
-## Getting Started
+A full-stack point-of-sale application for managing day-to-day sales and inventory from one dashboard. This portfolio project demonstrates a modern web app workflow for retail operations, built with Next.js, TypeScript, Prisma, and PostgreSQL.
 
-First, run the development server:
+[Open the live demo](https://pos-app-seven-ochre.vercel.app/) · [View the source](https://github.com/hussainmurtaza786/pos-app)
+
+## What it does
+
+- Records sales and helps track inventory.
+- Brings business activity and key figures into a dashboard.
+- Includes expense, return, and reporting workflows.
+- Organizes access through authenticated, role-based screens.
+- Uses a responsive interface designed for everyday point-of-sale tasks.
+
+## Built with
+
+- Next.js and React
+- TypeScript
+- Prisma ORM
+- PostgreSQL (Neon)
+- Chakra UI
+
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project notes
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This is an independently built portfolio project. Features and sample data in the live demo are provided for demonstration; do not use it to process real transactions or store real customer data.
 
-## Learn More
+## Author
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Hussain Murtaza** — [GitHub](https://github.com/hussainmurtaza786) · [Portfolio](https://portfolio-tan-iota-17.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/hussain-m-b3ab17404)
